@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="152" viewBox="0 0 620 152"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Tab completion for gpf in Zsh</title>
+  <desc id="desc">gpf expands to git push --force-with-lease --force-if-includes.
+    gpf! expands to git push --force.</desc>
+  <rect x=".5" y=".5" width="619" height="151" rx="9" fill="#161b22" stroke="#39424d"/>
+  <g font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="16" fill="#e6edf3">
+    <text x="22" y="34"><tspan fill="#8fc7ef">~/repo</tspan><tspan dx="10" fill="#80d8ae">❯</tspan><tspan dx="10">gpf</tspan></text>
+    <path d="M140 20v17" stroke="#e6edf3" stroke-width="2"/>
+    <text x="22" y="69" fill="#a4afbc" font-style="italic">Completing alias</text>
+    <g fill="#9edcc3">
+      <text x="22" y="99">gpf</text>
+      <text x="22" y="127">gpf!</text>
+    </g>
+    <g fill="#a4afbc">
+      <text x="72" y="99">--</text>
+      <text x="72" y="127">--</text>
+    </g>
+    <text x="102" y="99">git push --force-with-lease --force-if-includes</text>
+    <text x="102" y="127">git push --force</text>
+  </g>
+</svg>
