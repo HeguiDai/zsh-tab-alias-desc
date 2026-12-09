@@ -1,6 +1,8 @@
 autoload -Uz is-at-least
 if ! is-at-least 5.10; then
-  autoload -Uz "${${(%):-%x}:A:h}/functions/_command_names"
+  # Replace any cached definition before another compinit can resolve the system copy.
+  (( $+functions[_command_names] )) && unfunction _command_names
+  autoload -Uz +X "${${(%):-%x}:A:h}/functions/_command_names"
   return $?
 fi
 
