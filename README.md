@@ -13,7 +13,7 @@ press `Ctrl-X` followed by `a`, the default Zsh key binding.
 ### Oh My Zsh
 
 ```zsh
-git clone https://github.com/Natural-selection1/zsh-tab-alias-desc.git \
+git clone https://github.com/heguidai/zsh-tab-alias-desc.git \
   "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/plugins/zsh-tab-alias-desc"
 ```
 
@@ -28,7 +28,7 @@ plugins+=(... zsh-tab-alias-desc)
 Clone the plugin:
 
 ```zsh
-git clone https://github.com/Natural-selection1/zsh-tab-alias-desc.git \
+git clone https://github.com/heguidai/zsh-tab-alias-desc.git \
   ~/.zsh/plugins/zsh-tab-alias-desc
 ```
 
